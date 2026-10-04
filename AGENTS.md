@@ -8,3 +8,8 @@
 > Commits you push to the connected branch sync back to Lovable and show up in
 > the editor, so keep the branch in a working state.
 <!-- LOVABLE:END -->
+
+## Project structure
+
+- Keep the UrbanTechHub marketing experience on the index route with in-page section navigation; this keeps the redesign focused on the company homepage and avoids empty destination pages.
+- Keep marketing colors, typography, and motion in the global design system and use shared Button variants for calls to action; this makes the visual language consistent across the page.
