@@ -75,18 +75,18 @@ function Index() {
         <section className="relative isolate overflow-hidden border-b border-border">
           <img src={infrastructure} alt="Precision-connected server infrastructure with green-lit cables" width={1536} height={1024} fetchPriority="high" className="pointer-events-none absolute inset-0 -z-20 h-full w-full object-cover object-[62%_center] opacity-45 md:object-center md:opacity-75" />
           <div className="pointer-events-none absolute inset-0 -z-10 bg-[linear-gradient(90deg,var(--background)_0%,color-mix(in_oklab,var(--background)_92%,transparent)_45%,color-mix(in_oklab,var(--background)_20%,transparent)_100%)] max-md:bg-[linear-gradient(180deg,var(--background)_0%,color-mix(in_oklab,var(--background)_85%,transparent)_55%,color-mix(in_oklab,var(--background)_45%,transparent)_100%)]" />
-          <div className="mx-auto flex min-h-[650px] max-w-7xl flex-col justify-center px-5 pb-20 pt-16 md:min-h-[690px] md:px-8 md:py-24 lg:px-12">
+          <div className="mx-auto flex min-h-[570px] max-w-7xl flex-col justify-center px-5 pb-14 pt-12 md:min-h-[690px] md:px-8 md:py-24 lg:px-12">
             <p className="animate-rise flex items-center gap-2.5 font-mono text-[11px] font-medium uppercase text-primary md:text-xs">
               <span className="size-1.5 rounded-full bg-primary animate-blink" aria-hidden="true" />
               Nigeria · Built for what&apos;s next
             </p>
-            <h1 className="animate-rise mt-6 max-w-[10ch] font-display text-[clamp(3.55rem,6.2vw,7.2rem)] uppercase leading-[.91] md:mt-8" style={{ animationDelay: "80ms" }}>
+            <h1 className="animate-rise mt-6 max-w-[10ch] font-display text-[clamp(3.55rem,6.2vw,7.2rem)] uppercase leading-[.91] [animation-delay:80ms] md:mt-8">
               Digital that <span className="text-primary">moves</span> you forward<span className="text-primary">.</span>
             </h1>
-            <p className="animate-rise mt-7 max-w-[39ch] text-[15px] leading-relaxed text-muted-foreground md:max-w-[47ch] md:text-lg" style={{ animationDelay: "160ms" }}>
+            <p className="animate-rise mt-7 max-w-[39ch] text-[15px] leading-relaxed text-muted-foreground [animation-delay:160ms] md:max-w-[47ch] md:text-lg">
               Web, mobile, cloud, marketing and security. Everything you need to build a stronger digital future, with one team in your corner.
             </p>
-            <div className="animate-rise mt-8 flex max-w-[420px] flex-col gap-3 sm:flex-row" style={{ animationDelay: "240ms" }}>
+            <div className="animate-rise mt-8 flex max-w-[420px] flex-col gap-3 [animation-delay:240ms] sm:flex-row">
               <Button asChild variant="kinetic" size="kinetic" className="justify-between sm:min-w-[190px]">
                 <a href="#contact">Start a project <ArrowRight aria-hidden="true" /></a>
               </Button>
@@ -104,7 +104,7 @@ function Index() {
           </div>
         </div>
 
-        <section id="services" className="scroll-mt-16 border-b border-border py-20 md:py-28">
+        <section id="services" className="scroll-mt-16 border-b border-border py-14 md:py-28">
           <div className="mx-auto max-w-7xl px-5 md:px-8 lg:px-12">
             <div className="mb-9 flex items-end justify-between gap-4 md:mb-14">
               <div>
