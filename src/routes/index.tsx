@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { ArrowDownRight, ArrowRight, Menu, X } from "lucide-react";
 import { useState } from "react";
-import { Button } from "@/components/ui/button";
+import { Button, ButtonLink } from "@/components/ui/button";
 import infrastructure from "@/assets/urban-tech-infrastructure.jpg";
 
 export const Route = createFileRoute("/")({
@@ -55,9 +55,9 @@ function Index() {
             <a href="#approach" className="text-sm text-muted-foreground transition-colors hover:text-primary">Approach</a>
             <a href="#contact" className="text-sm text-muted-foreground transition-colors hover:text-primary">Contact</a>
           </nav>
-          <Button asChild variant="kinetic" size="kinetic" className="hidden md:inline-flex">
-            <a href="#contact">Start a project <ArrowUpRightIcon /></a>
-          </Button>
+          <ButtonLink variant="kinetic" size="kinetic" className="hidden md:inline-flex" href="#contact">
+            Start a project <ArrowUpRightIcon />
+          </ButtonLink>
           <Button variant="kineticMenu" size="icon" className="md:hidden" aria-label={menuOpen ? "Close menu" : "Open menu"} aria-expanded={menuOpen} onClick={() => setMenuOpen((open) => !open)}>
             {menuOpen ? <X aria-hidden="true" /> : <Menu aria-hidden="true" />}
           </Button>
@@ -87,12 +87,12 @@ function Index() {
               Web, mobile, cloud, marketing and security. Everything you need to build a stronger digital future, with one team in your corner.
             </p>
             <div className="animate-rise mt-8 flex max-w-[420px] flex-col gap-3 [animation-delay:240ms] sm:flex-row">
-              <Button asChild variant="kinetic" size="kinetic" className="justify-between sm:min-w-[190px]">
-                <a href="#contact">Start a project <ArrowRight aria-hidden="true" /></a>
-              </Button>
-              <Button asChild variant="kineticOutline" size="kinetic" className="sm:min-w-[190px]">
-                <a href="#services">See our capabilities</a>
-              </Button>
+              <ButtonLink variant="kinetic" size="kinetic" className="justify-between sm:min-w-[190px]" href="#contact">
+                Start a project <ArrowRight aria-hidden="true" />
+              </ButtonLink>
+              <ButtonLink variant="kineticOutline" size="kinetic" className="sm:min-w-[190px]" href="#services">
+                See our capabilities
+              </ButtonLink>
             </div>
           </div>
           <div className="absolute bottom-5 right-5 hidden items-center gap-2 font-mono text-[10px] uppercase text-muted-foreground md:flex lg:right-12"><span className="h-px w-8 bg-primary" /> Digital solutions / 001</div>
@@ -156,9 +156,9 @@ function Index() {
               <p className="font-mono text-[11px] uppercase">Let&apos;s build</p>
               <h2 className="mt-3 font-display text-4xl uppercase leading-none md:text-7xl">Ready to move?</h2>
               <p className="mt-4 max-w-[40ch] text-sm leading-relaxed md:text-base">Tell us what you have in mind. We&apos;d love to hear about it.</p>
-              <Button asChild variant="kineticInverse" size="kinetic" className="mt-8 w-full justify-between sm:w-auto sm:min-w-[270px]">
-                <a href="mailto:Info@urbantechhub.ng?subject=Let's%20build%20something">Info@urbantechhub.ng <ArrowRight aria-hidden="true" /></a>
-              </Button>
+              <ButtonLink variant="kineticInverse" size="kinetic" className="mt-8 w-full justify-between sm:w-auto sm:min-w-[270px]" href="mailto:Info@urbantechhub.ng?subject=Let's%20build%20something">
+                Info@urbantechhub.ng <ArrowRight aria-hidden="true" />
+              </ButtonLink>
             </div>
           </div>
         </section>
