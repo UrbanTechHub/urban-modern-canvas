@@ -1,0 +1,3 @@
+- [ ] Build shared UrbanTechHub navigation and footer for all pages.
+- [ ] Create dedicated Home, Services, About, Contact, and five service-detail pages.
+- [ ] Add unique page metadata and verify routes/build output.
