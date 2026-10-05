@@ -11,5 +11,5 @@
 
 ## Project structure
 
-- Keep the UrbanTechHub marketing experience on the index route with in-page section navigation; this keeps the redesign focused on the company homepage and avoids empty destination pages.
-- Keep marketing colors, typography, and motion in the global design system and use shared Button variants for calls to action; this makes the visual language consistent across the page.
+- Organize UrbanTechHub as a multi-page marketing site with shared navigation and footer, dedicated company/contact pages, and a distinct page for each service; this makes every main offering directly discoverable and shareable.
+- Keep marketing colors, typography, and motion in the global design system and use shared Button variants for calls to action; this makes the visual language consistent across pages.
