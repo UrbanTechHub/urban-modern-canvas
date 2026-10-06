@@ -33,7 +33,7 @@ function ServiceNotFound() {
 function ServicePage() {
   const { service } = Route.useLoaderData();
   const currentIndex = services.findIndex((item) => item.slug === service.slug);
-  const nextService = services[(currentIndex + 1) % services.length];
+  const nextService = services[(currentIndex + 1) % services.length] ?? services[0];
 
   return (
     <SiteLayout>
