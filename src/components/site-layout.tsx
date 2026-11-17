@@ -16,6 +16,7 @@ export function SiteHeader() {
   const [menuOpen, setMenuOpen] = useState(false);
   const links = [
     { label: "Services", to: "/services" as const },
+    { label: "Portfolio", to: "/portfolio" as const },
     { label: "About", to: "/about" as const },
     { label: "Contact", to: "/contact" as const },
   ];
@@ -58,6 +59,7 @@ export function SiteFooter() {
         <Wordmark />
         <nav aria-label="Footer navigation" className="flex flex-wrap gap-x-6 gap-y-2 text-sm text-muted-foreground">
           <Link to="/services" className="transition-colors hover:text-primary">Services</Link>
+          <Link to="/portfolio" className="transition-colors hover:text-primary">Portfolio</Link>
           <Link to="/about" className="transition-colors hover:text-primary">About</Link>
           <Link to="/contact" className="transition-colors hover:text-primary">Contact</Link>
         </nav>

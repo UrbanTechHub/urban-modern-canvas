@@ -5,6 +5,20 @@ import { SiteLayout } from "@/components/site-layout";
 import { services } from "@/lib/services";
 import infrastructure from "@/assets/urban-tech-infrastructure.jpg";
 
+const processSteps = [
+  { number: "01", title: "Consultation & analysis", copy: "We start by understanding your business needs, goals and target audience." },
+  { number: "02", title: "Strategic planning", copy: "A tailored strategy and roadmap shape the right next steps." },
+  { number: "03", title: "Design & development", copy: "We bring your vision to life with thoughtful design and modern technology." },
+  { number: "04", title: "Testing & quality assurance", copy: "Careful testing helps your project meet the highest standards." },
+  { number: "05", title: "Launch & support", copy: "We launch your project and provide ongoing support and maintenance." },
+];
+
+const reasons = [
+  { title: "Award-winning team", copy: "Recognized for excellence in digital solutions and client satisfaction." },
+  { title: "Fast delivery", copy: "Projects delivered on time and within budget, without compromising on quality." },
+  { title: "24/7 support", copy: "Round-the-clock support to help your digital presence run smoothly." },
+];
+
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
@@ -69,6 +83,44 @@ function Index() {
           <div className="mx-auto max-w-7xl px-5 md:px-8 lg:px-12">
             <div className="mb-9 flex items-end justify-between gap-4 md:mb-14"><div><p className="mb-3 font-mono text-[11px] uppercase text-primary">How we think</p><h2 className="font-display text-4xl uppercase leading-none md:text-6xl">Built with intent</h2></div><Link to="/about" className="hidden items-center gap-2 pb-1 text-sm text-primary sm:inline-flex">About us <ArrowUpRight aria-hidden="true" className="size-4" /></Link></div>
             <div className="grid grid-cols-3 gap-2 md:gap-4">{pillars.map((pillar) => <div key={pillar.marker} className="min-w-0 rounded-lg border border-border p-3.5 md:min-h-[190px] md:p-7"><span className="font-mono text-[10px] text-primary md:text-xs">{pillar.marker}</span><h3 className="mt-3 font-display text-[clamp(1.15rem,2.5vw,2.8rem)] uppercase leading-none md:mt-8">{pillar.title}</h3><p className="mt-2 text-[11px] leading-snug text-muted-foreground md:max-w-[22ch] md:text-sm">{pillar.description}</p></div>)}</div>
+          </div>
+        </section>
+
+        <section aria-labelledby="process-heading" className="border-b border-border bg-card/40 py-16 md:py-28">
+          <div className="mx-auto max-w-7xl px-5 md:px-8 lg:px-12">
+            <div className="grid gap-8 md:grid-cols-[.75fr_1.25fr] md:gap-16">
+              <div className="md:sticky md:top-28 md:self-start">
+                <p className="font-mono text-[11px] uppercase text-primary">Our working process / 01—05</p>
+                <h2 id="process-heading" className="mt-4 max-w-[12ch] font-display text-5xl uppercase leading-[.95] md:text-7xl">From first idea to <span className="text-primary">what&apos;s next.</span></h2>
+                <p className="mt-5 max-w-md text-sm leading-relaxed text-muted-foreground md:text-base">A step-by-step approach to transforming your digital presence and achieving measurable results.</p>
+              </div>
+              <ol className="divide-y divide-border border-y border-border">
+                {processSteps.map((step) => (
+                  <li key={step.number} className="grid gap-3 py-5 sm:grid-cols-[56px_1fr] sm:gap-5 md:py-7">
+                    <span className="font-mono text-xs text-primary">{step.number}</span>
+                    <div><h3 className="font-display text-2xl uppercase md:text-3xl">{step.title}</h3><p className="mt-2 max-w-lg text-sm leading-relaxed text-muted-foreground">{step.copy}</p></div>
+                  </li>
+                ))}
+              </ol>
+            </div>
+          </div>
+        </section>
+
+        <section aria-labelledby="reasons-heading" className="border-b border-border py-16 md:py-28">
+          <div className="mx-auto max-w-7xl px-5 md:px-8 lg:px-12">
+            <div className="grid gap-8 md:grid-cols-[.8fr_1.2fr] md:items-end md:gap-16">
+              <div><p className="font-mono text-[11px] uppercase text-primary">Why choose us</p><h2 id="reasons-heading" className="mt-4 max-w-[11ch] font-display text-5xl uppercase leading-[.95] md:text-7xl">Excellence in every project.</h2></div>
+              <p className="max-w-xl pb-1 text-base leading-relaxed text-muted-foreground md:text-lg">Industry expertise meets thoughtful technology, backed by a team committed to helping each project succeed.</p>
+            </div>
+            <div className="mt-10 grid border-y border-border md:mt-16 md:grid-cols-3 md:divide-x md:divide-border">
+              {reasons.map((reason, index) => (
+                <article key={reason.title} className="grid grid-cols-[42px_1fr] gap-3 border-b border-border py-6 last:border-b-0 md:border-b-0 md:px-6 md:py-7 md:first:pl-0 md:last:pr-0">
+                  <span className="font-mono text-xs text-primary">0{index + 1}</span>
+                  <div><h3 className="font-display text-2xl uppercase">{reason.title}</h3><p className="mt-3 text-sm leading-relaxed text-muted-foreground">{reason.copy}</p></div>
+                </article>
+              ))}
+            </div>
+            <Link to="/portfolio" className="mt-8 inline-flex items-center gap-2 text-sm text-primary transition-colors hover:text-foreground">Explore interactive concepts <ArrowUpRight aria-hidden="true" className="size-4" /></Link>
           </div>
         </section>
 
