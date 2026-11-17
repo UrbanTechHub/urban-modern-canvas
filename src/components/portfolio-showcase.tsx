@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { ArrowRight, Check, Code2, Megaphone, Smartphone } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { services } from "@/lib/services";
+import { services, type Service } from "@/lib/services";
 
 const showcases = [
   { id: "web", label: "Web experience", icon: Code2, discipline: "Web development" },
@@ -64,7 +64,7 @@ export function PortfolioShowcase() {
 
 function WebsiteDemo() {
   const [page, setPage] = useState("Home");
-  const [selectedService, setSelectedService] = useState(services[0]);
+  const [selectedService, setSelectedService] = useState<Service>(services[0]);
   const sampleServices = services.slice(0, 3);
 
   return (
@@ -84,7 +84,7 @@ function WebsiteDemo() {
 
 function MobileDemo() {
   const [activeTab, setActiveTab] = useState("Today");
-  const [selectedService, setSelectedService] = useState(services[0]);
+  const [selectedService, setSelectedService] = useState<Service>(services[0]);
   const [requested, setRequested] = useState(false);
   const mobileServices = services.slice(0, 4);
 
