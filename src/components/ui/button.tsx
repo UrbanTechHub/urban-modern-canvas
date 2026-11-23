@@ -10,10 +10,10 @@ const buttonVariants = cva(
     variants: {
       variant: {
         default: "bg-primary text-primary-foreground shadow hover:bg-primary/90",
-        kinetic: "bg-primary text-primary-foreground font-semibold hover:bg-primary/90 hover:-translate-y-0.5 transition-all duration-200",
-        kineticOutline: "border border-border bg-transparent text-foreground font-medium hover:border-primary/50 hover:text-primary transition-colors duration-200",
-        kineticInverse: "bg-primary-foreground text-primary font-semibold hover:bg-primary-foreground/90 hover:-translate-y-0.5 transition-all duration-200",
-        kineticMenu: "border border-primary/30 bg-primary/10 text-primary hover:bg-primary/20 transition-colors duration-200",
+        kinetic: "rounded-full bg-foreground text-background font-semibold hover:opacity-90 hover:-translate-y-0.5 transition-all duration-200",
+        kineticOutline: "rounded-full border border-foreground/20 bg-background text-foreground font-medium hover:border-primary/50 hover:text-primary transition-colors duration-200",
+        kineticInverse: "rounded-full bg-background text-foreground font-semibold hover:bg-muted transition-colors duration-200",
+        kineticMenu: "rounded-full border border-border bg-muted text-foreground hover:bg-secondary transition-colors duration-200",
         destructive: "bg-destructive text-destructive-foreground shadow-sm hover:bg-destructive/90",
         outline:
           "border border-input bg-background shadow-sm hover:bg-accent hover:text-accent-foreground",
@@ -26,7 +26,7 @@ const buttonVariants = cva(
         sm: "h-8 rounded-md px-3 text-xs",
         lg: "h-10 rounded-md px-8",
         icon: "h-9 w-9",
-        kinetic: "h-13 px-5 text-[15px] rounded-lg",
+        kinetic: "h-12 px-6 text-sm rounded-full",
       },
     },
     defaultVariants: {
