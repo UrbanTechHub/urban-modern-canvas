@@ -38,11 +38,11 @@ function ServicePage() {
   return (
     <SiteLayout>
       <main>
-        <section className="border-b border-border py-16 md:py-24"><div className="mx-auto max-w-7xl px-5 md:px-8 lg:px-12">
-          <Link to="/services" className="inline-flex items-center gap-2 font-mono text-[11px] uppercase text-muted-foreground transition-colors hover:text-primary"><ArrowLeft aria-hidden="true" className="size-4" /> All services</Link>
+        <section className="border-b border-background/10 bg-foreground py-16 text-background md:py-24"><div className="mx-auto max-w-7xl px-5 md:px-8 lg:px-12">
+          <Link to="/services" className="inline-flex items-center gap-2 font-mono text-[11px] uppercase text-background/70 transition-colors hover:text-primary"><ArrowLeft aria-hidden="true" className="size-4" /> All services</Link>
           <p className="mt-12 font-mono text-[11px] uppercase text-primary">Service / {service.number}</p>
           <h1 className="mt-5 max-w-5xl font-display text-5xl uppercase leading-[.95] md:text-7xl">{service.name}<span className="text-primary">.</span></h1>
-          <p className="mt-7 max-w-2xl text-base leading-relaxed text-muted-foreground md:text-lg">{service.intro}</p>
+          <p className="mt-7 max-w-2xl text-base leading-relaxed text-background/75 md:text-lg">{service.intro}</p>
         </div></section>
         <section className="py-16 md:py-24"><div className="mx-auto grid max-w-7xl gap-12 px-5 md:grid-cols-[.8fr_1.2fr] md:px-8 lg:px-12">
           <div><p className="font-mono text-[11px] uppercase text-primary">How we can help</p><h2 className="mt-4 font-display text-4xl uppercase md:text-5xl">Made for your next move.</h2></div>

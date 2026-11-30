@@ -19,11 +19,11 @@ function ServicesPage() {
   return (
     <SiteLayout>
       <main>
-        <section className="border-b border-border py-20 md:py-28">
+        <section className="border-b border-background/10 bg-foreground py-20 text-background md:py-28">
           <div className="mx-auto max-w-5xl px-5 text-center md:px-8">
-            <p className="text-sm font-semibold text-primary">Our services</p>
-            <h1 className="mx-auto mt-5 max-w-[16ch] text-5xl font-semibold leading-tight md:text-7xl">Digital capabilities. <span className="text-primary">Real-world focus.</span></h1>
-            <p className="mx-auto mt-7 max-w-2xl text-base leading-relaxed text-muted-foreground md:text-lg">From the first idea to the systems that support it, we bring the digital skills your business needs to make progress.</p>
+            <p className="font-mono text-xs uppercase text-primary">Our services</p>
+            <h1 className="mx-auto mt-5 max-w-[16ch] font-display text-5xl font-semibold leading-tight md:text-7xl">Digital capabilities. <span className="text-primary">Real-world focus.</span></h1>
+            <p className="mx-auto mt-7 max-w-2xl text-base leading-relaxed text-background/75 md:text-lg">From the first idea to the systems that support it, we bring the digital skills your business needs to make progress.</p>
           </div>
         </section>
         <section className="py-14 md:py-20"><div className="mx-auto max-w-7xl px-5 md:px-8 lg:px-12">
@@ -31,7 +31,7 @@ function ServicesPage() {
             {services.map((service) => (
               <Link key={service.slug} to="/services/$slug" params={{ slug: service.slug }} className="group grid gap-4 py-7 transition-colors hover:bg-muted md:grid-cols-[90px_1fr_1fr_40px] md:items-center md:gap-8 md:py-9">
                 <span className="text-sm font-semibold text-primary">{service.number} / 05</span>
-                <h2 className="text-2xl font-semibold md:text-3xl">{service.name}</h2>
+                <h2 className="font-display text-2xl font-semibold md:text-3xl">{service.name}</h2>
                 <p className="max-w-xl text-sm leading-relaxed text-muted-foreground md:text-base">{service.short}</p>
                 <ArrowRight aria-hidden="true" className="size-5 text-primary transition-transform group-hover:translate-x-1" />
               </Link>

@@ -3,3 +3,4 @@
 - [x] Add new homepage sections using only verified company information.
 - [x] Build a Portfolio page with interactive work samples, clearly labeled where actual project details are unavailable.
 - [ ] Add unique page metadata and verify routes/build output.
+- [ ] Apply the uploaded agency template across the UrbanTechHub pages without adding unverified claims.

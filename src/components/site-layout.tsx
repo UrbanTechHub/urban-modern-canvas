@@ -22,12 +22,12 @@ export function SiteHeader() {
   ];
 
   return (
-    <header className="sticky top-0 z-50 border-b border-border/70 bg-background/95 backdrop-blur-lg">
+    <header className="sticky top-0 z-50 border-b border-background/10 bg-foreground text-background">
       <div className="mx-auto flex h-[76px] max-w-7xl items-center justify-between px-5 md:px-8 lg:px-12">
         <Wordmark />
         <nav aria-label="Main navigation" className="hidden items-center gap-8 md:flex">
           {links.map((link) => (
-            <Link key={link.to} to={link.to} activeProps={{ className: "text-foreground" }} className="text-sm font-medium text-muted-foreground transition-colors hover:text-foreground">
+            <Link key={link.to} to={link.to} activeProps={{ className: "text-background" }} className="text-sm font-medium text-background/70 transition-colors hover:text-background">
               {link.label}
             </Link>
           ))}
@@ -40,9 +40,9 @@ export function SiteHeader() {
         </Button>
       </div>
       {menuOpen && (
-        <nav aria-label="Mobile navigation" className="border-t border-border bg-background px-5 py-3 md:hidden">
+        <nav aria-label="Mobile navigation" className="border-t border-background/10 bg-foreground px-5 py-3 text-background md:hidden">
           {links.map((link) => (
-            <Link key={link.to} to={link.to} onClick={() => setMenuOpen(false)} className="flex items-center justify-between border-b border-border py-4 text-base font-medium last:border-b-0">
+            <Link key={link.to} to={link.to} onClick={() => setMenuOpen(false)} className="flex items-center justify-between border-b border-background/10 py-4 text-base font-medium last:border-b-0">
               {link.label}<ArrowRight className="size-4 text-primary" aria-hidden="true" />
             </Link>
           ))}
@@ -54,16 +54,16 @@ export function SiteHeader() {
 
 export function SiteFooter() {
   return (
-    <footer className="border-t border-border py-10 md:py-12">
+    <footer className="border-t border-background/10 bg-foreground py-10 text-background md:py-12">
       <div className="mx-auto flex max-w-7xl flex-col gap-7 px-5 md:flex-row md:items-center md:justify-between md:px-8 lg:px-12">
-        <div className="flex flex-col gap-2"><Wordmark /><span className="text-sm text-muted-foreground">Digital solutions, built around your next move.</span></div>
-        <nav aria-label="Footer navigation" className="flex flex-wrap gap-x-6 gap-y-2 text-sm text-muted-foreground">
-          <Link to="/services" className="transition-colors hover:text-foreground">Services</Link>
-          <Link to="/portfolio" className="transition-colors hover:text-foreground">Portfolio</Link>
-          <Link to="/about" className="transition-colors hover:text-foreground">About</Link>
-          <Link to="/contact" className="transition-colors hover:text-foreground">Contact</Link>
+        <div className="flex flex-col gap-2"><Wordmark /><span className="text-sm text-background/65">Digital solutions, built around your next move.</span></div>
+        <nav aria-label="Footer navigation" className="flex flex-wrap gap-x-6 gap-y-2 text-sm text-background/70">
+          <Link to="/services" className="transition-colors hover:text-background">Services</Link>
+          <Link to="/portfolio" className="transition-colors hover:text-background">Portfolio</Link>
+          <Link to="/about" className="transition-colors hover:text-background">About</Link>
+          <Link to="/contact" className="transition-colors hover:text-background">Contact</Link>
         </nav>
-        <span className="text-sm text-muted-foreground">© {new Date().getFullYear()} · Lagos, Nigeria</span>
+        <span className="text-sm text-background/65">© {new Date().getFullYear()} · Lagos, Nigeria</span>
       </div>
     </footer>
   );

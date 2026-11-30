@@ -22,11 +22,11 @@ function PortfolioPage() {
   return (
     <SiteLayout>
       <main>
-        <section className="border-b border-border py-16 md:py-24">
+        <section className="border-b border-background/10 bg-foreground py-16 text-background md:py-24">
           <div className="mx-auto max-w-7xl px-5 md:px-8 lg:px-12">
             <p className="font-mono text-[11px] uppercase text-primary">Portfolio / Interactive concepts</p>
-            <h1 className="mt-5 max-w-5xl font-display text-5xl uppercase leading-[.95] md:text-7xl">Explore what digital can <span className="text-primary">feel like.</span></h1>
-            <p className="mt-7 max-w-2xl text-base leading-relaxed text-muted-foreground md:text-lg">Our published portfolio is coming soon. In the meantime, explore these interactive concepts—examples of digital experiences, not completed client projects.</p>
+            <h1 className="mt-5 max-w-5xl font-display text-5xl font-semibold leading-[.98] md:text-7xl">Explore what digital can <span className="text-primary">feel like.</span></h1>
+            <p className="mt-7 max-w-2xl text-base leading-relaxed text-background/75 md:text-lg">Our published portfolio is coming soon. In the meantime, explore these interactive concepts—examples of digital experiences, not completed client projects.</p>
           </div>
         </section>
         <section className="border-b border-border py-12 md:py-20">

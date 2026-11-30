@@ -10,10 +10,10 @@ const buttonVariants = cva(
     variants: {
       variant: {
         default: "bg-primary text-primary-foreground shadow hover:bg-primary/90",
-        kinetic: "rounded-full bg-foreground text-background font-semibold hover:opacity-90 hover:-translate-y-0.5 transition-all duration-200",
+        kinetic: "rounded-full bg-primary text-primary-foreground font-semibold hover:bg-primary/90 hover:-translate-y-0.5 transition-all duration-200",
         kineticOutline: "rounded-full border border-foreground/20 bg-background text-foreground font-medium hover:border-primary/50 hover:text-primary transition-colors duration-200",
         kineticInverse: "rounded-full bg-background text-foreground font-semibold hover:bg-muted transition-colors duration-200",
-        kineticMenu: "rounded-full border border-border bg-muted text-foreground hover:bg-secondary transition-colors duration-200",
+        kineticMenu: "rounded-full bg-primary text-primary-foreground hover:bg-primary/90 transition-colors duration-200",
         destructive: "bg-destructive text-destructive-foreground shadow-sm hover:bg-destructive/90",
         outline:
           "border border-input bg-background shadow-sm hover:bg-accent hover:text-accent-foreground",
