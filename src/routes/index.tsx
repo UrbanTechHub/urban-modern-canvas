@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowRight, ArrowUpRight } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Cloud, Code2, Megaphone, ShieldCheck, Smartphone } from "lucide-react";
 import { ButtonLink } from "@/components/ui/button";
 import { SiteLayout } from "@/components/site-layout";
 import { services } from "@/lib/services";
@@ -40,42 +40,45 @@ const pillars = [
 ];
 
 function Index() {
+  const serviceIcons = [Code2, Smartphone, Cloud, Megaphone, ShieldCheck];
+
   return (
     <SiteLayout>
       <main>
         <section className="relative isolate overflow-hidden bg-foreground text-background">
-          <img src={astronaut} alt="Astronaut floating among orbiting planets" width={1536} height={1024} fetchPriority="high" className="pointer-events-none absolute inset-0 h-full w-full object-cover object-[70%_center] opacity-90 md:left-auto md:w-[76%] md:object-center" />
-          <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-foreground/95 via-foreground/80 to-foreground/40 md:bg-gradient-to-r md:from-foreground md:via-foreground/90 md:to-transparent" />
-          <div className="relative z-10 mx-auto flex min-h-[590px] max-w-7xl flex-col justify-center px-5 py-16 md:min-h-[700px] md:px-8 lg:px-12">
+          <img src={astronaut} alt="Astronaut floating among orbiting planets" width={1536} height={1024} fetchPriority="high" className="pointer-events-none absolute inset-0 h-full w-full object-cover object-[67%_center] opacity-90" />
+          <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-foreground via-foreground/85 to-foreground/20 md:via-foreground/60 md:to-transparent" />
+          <div className="relative z-10 mx-auto flex min-h-[610px] max-w-7xl flex-col justify-center px-5 py-16 md:min-h-[700px] md:px-8 lg:px-12">
             <div className="max-w-[620px]">
               <p className="inline-flex items-center gap-2 font-mono text-xs uppercase text-background/75"><span className="size-2 rounded-full bg-primary" aria-hidden="true" />Digital solutions · Lagos, Nigeria</p>
-              <h1 className="mt-7 max-w-[13ch] font-display text-5xl font-semibold leading-[1.04] sm:text-6xl md:text-7xl">Digital that helps <span className="text-primary">you move forward.</span></h1>
+              <h1 className="mt-7 max-w-[12ch] font-display text-4xl font-semibold leading-[1.15] sm:text-5xl md:text-6xl">Digital that helps <span className="text-primary">you move forward.</span></h1>
               <p className="mt-6 max-w-lg text-base leading-relaxed text-background/75 md:text-lg">Web, mobile, cloud, marketing and security—brought together to support your next move.</p>
               <div className="mt-8 flex flex-wrap items-center gap-3">
-                <ButtonLink variant="kinetic" size="kinetic" href="mailto:Info@urbantechhub.ng?subject=Let%27s%20build%20something">Start a project <ArrowRight aria-hidden="true" /></ButtonLink>
+                <ButtonLink variant="kinetic" size="kinetic" href="mailto:Info@urbantechhub.ng?subject=Let%27s%20build%20something">Get in touch <ArrowRight aria-hidden="true" /></ButtonLink>
                 <ButtonLink variant="kineticInverse" size="kinetic" href="/services">Explore services <ArrowRight aria-hidden="true" /></ButtonLink>
               </div>
             </div>
           </div>
         </section>
 
-        <section aria-label="Core capabilities" className="border-b border-border bg-background py-7">
-          <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-center gap-x-7 gap-y-3 px-5 text-sm font-medium text-muted-foreground md:gap-x-10 md:px-8 lg:px-12">
-            {services.map((service) => <span key={service.slug} className="whitespace-nowrap">{service.name}</span>)}
+        <section aria-label="Core capabilities" className="border-b border-border bg-background py-8">
+          <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-center gap-x-8 gap-y-4 px-5 text-sm font-medium text-muted-foreground md:gap-x-12 md:px-8 lg:px-12">
+            {services.map((service) => <span key={service.slug} className="whitespace-nowrap transition-colors hover:text-primary">{service.name}</span>)}
           </div>
         </section>
 
-        <section id="services" className="scroll-mt-20 bg-foreground py-20 text-background md:py-28">
-          <div className="mx-auto max-w-7xl px-5 md:px-8 lg:px-12">
-            <div className="mb-10 flex flex-col gap-5 md:mb-14 md:flex-row md:items-end md:justify-between"><div><p className="mb-3 font-mono text-xs uppercase text-primary">Our services</p><h2 className="max-w-[14ch] font-display text-4xl font-semibold leading-tight md:text-6xl">Delivering the right solutions.</h2><p className="mt-4 max-w-2xl text-background/70">Digital capabilities shaped around your business and the people you serve.</p></div><Link to="/services" className="inline-flex items-center gap-2 text-sm font-semibold text-background transition-colors hover:text-primary">Explore all services <ArrowUpRight aria-hidden="true" className="size-4" /></Link></div>
+        <section id="services" className="scroll-mt-20 bg-background px-5 py-12 md:px-8 md:py-20 lg:px-12">
+          <div className="mx-auto max-w-7xl rounded-panel bg-foreground px-5 py-12 text-background sm:px-8 md:px-12 md:py-16">
+            <div className="mx-auto mb-10 max-w-3xl text-center md:mb-14"><p className="mb-3 font-mono text-xs uppercase text-primary">Our services</p><h2 className="font-display text-3xl font-semibold leading-tight md:text-5xl">Delivering the right solutions.</h2><p className="mx-auto mt-4 max-w-2xl text-background/70">Digital capabilities shaped around your business and the people you serve.</p></div>
             <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
               {services.map((service) => (
-                <Link key={service.number} to="/services/$slug" params={{ slug: service.slug }} className="group flex min-h-[220px] flex-col justify-between rounded-lg border border-background/15 bg-background/5 p-5 transition-colors hover:border-primary/60 hover:bg-background/10 md:p-6">
-                  <span className="font-mono text-xs text-background/55">{service.number} / 05</span>
-                  <div><h3 className="font-display text-xl font-semibold transition-colors group-hover:text-primary">{service.name}</h3><p className="mt-2 text-sm leading-relaxed text-background/70">{service.short}</p><span className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-primary">Learn more <ArrowRight aria-hidden="true" className="size-4 transition-transform group-hover:translate-x-1" /></span></div>
+                <Link key={service.number} to="/services/$slug" params={{ slug: service.slug }} className="group flex min-h-[225px] flex-col rounded-lg border border-background/10 bg-background/5 p-5 transition-colors hover:border-primary/60 hover:bg-background/10 md:p-6">
+                  <div className="flex items-center justify-between"><span className="font-mono text-xs text-background/55">{service.number} / 05</span>{(() => { const Icon = serviceIcons[Number(service.number) - 1] ?? Code2; return <Icon aria-hidden="true" className="size-5 text-primary" />; })()}</div>
+                  <div className="mt-auto pt-8"><h3 className="font-display text-base font-semibold leading-snug transition-colors group-hover:text-primary md:text-lg">{service.name}</h3><p className="mt-2 text-sm leading-relaxed text-background/70">{service.short}</p><span className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-primary">Learn more <ArrowRight aria-hidden="true" className="size-4 transition-transform group-hover:translate-x-1" /></span></div>
                 </Link>
               ))}
             </div>
+            <Link to="/services" className="mx-auto mt-9 inline-flex items-center gap-2 text-sm font-semibold text-background transition-colors hover:text-primary">Explore all services <ArrowUpRight aria-hidden="true" className="size-4" /></Link>
           </div>
         </section>
 
@@ -114,10 +117,10 @@ function Index() {
           </div>
         </section>
 
-        <section id="contact" className="scroll-mt-20 bg-primary py-16 text-primary-foreground md:py-24">
-          <div className="mx-auto flex max-w-7xl flex-col gap-8 px-5 md:flex-row md:items-center md:justify-between md:px-8 lg:px-12">
-            <div><p className="font-mono text-xs uppercase text-primary-foreground/75">Let&apos;s build</p><h2 className="mt-3 font-display text-4xl font-semibold leading-tight md:text-6xl">Ready for your next move?</h2><p className="mt-4 max-w-xl text-base leading-relaxed text-primary-foreground/80">Tell us what you have in mind. We&apos;d love to hear about it.</p></div>
-            <ButtonLink variant="kineticInverse" size="kinetic" href="mailto:Info@urbantechhub.ng?subject=Let%27s%20build%20something">Start a conversation <ArrowRight aria-hidden="true" /></ButtonLink>
+        <section id="contact" className="scroll-mt-20 bg-background px-5 py-12 md:px-8 md:py-20 lg:px-12">
+          <div className="mx-auto flex max-w-7xl flex-col gap-8 rounded-panel bg-foreground px-6 py-10 text-background sm:px-10 md:flex-row md:items-center md:justify-between md:px-14 md:py-14">
+            <div><p className="font-mono text-xs uppercase text-primary">Let&apos;s build</p><h2 className="mt-3 max-w-[18ch] font-display text-3xl font-semibold leading-tight md:text-5xl">Ready for your next move?</h2><p className="mt-4 max-w-xl text-base leading-relaxed text-background/75">Tell us what you have in mind. We&apos;d love to hear about it.</p></div>
+            <ButtonLink variant="kinetic" size="kinetic" href="mailto:Info@urbantechhub.ng?subject=Let%27s%20build%20something">Start a conversation <ArrowRight aria-hidden="true" /></ButtonLink>
           </div>
         </section>
       </main>

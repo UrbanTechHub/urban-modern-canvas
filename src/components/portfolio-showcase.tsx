@@ -47,10 +47,10 @@ export function PortfolioShowcase() {
         <p className="mt-6 max-w-sm text-sm leading-relaxed text-muted-foreground">Each concept is a small, hands-on preview of the kind of digital experience our team can create.</p>
       </div>
 
-      <div id="portfolio-preview" role="tabpanel" aria-labelledby={`portfolio-tab-${activeDemo}`} className="min-h-[440px] overflow-hidden rounded-lg border border-border bg-card">
-        <div className="flex items-center justify-between border-b border-border px-4 py-3">
+      <div id="portfolio-preview" role="tabpanel" aria-labelledby={`portfolio-tab-${activeDemo}`} className="min-h-[440px] overflow-hidden rounded-lg border border-background/10 bg-foreground text-background">
+        <div className="flex items-center justify-between border-b border-background/10 px-4 py-3">
           <div className="flex items-center gap-2" aria-hidden="true"><span className="size-2 rounded-full bg-destructive/70" /><span className="size-2 rounded-full bg-primary/60" /><span className="size-2 rounded-full bg-muted-foreground/60" /></div>
-          <span className="font-mono text-[10px] uppercase text-muted-foreground">Interactive concept / {current.discipline}</span>
+          <span className="font-mono text-[10px] uppercase text-background/60">Interactive concept / {current.discipline}</span>
         </div>
         <div className="p-4 sm:p-7">
           {activeDemo === "web" && <WebsiteDemo />}
@@ -68,7 +68,7 @@ function WebsiteDemo() {
   const sampleServices = services.slice(0, 3);
 
   return (
-    <div className="min-h-[350px] bg-background p-4 sm:p-6">
+    <div className="min-h-[350px] bg-background p-4 text-foreground sm:p-6">
       <div className="flex flex-wrap items-center justify-between gap-4 border-b border-border pb-4">
         <span className="font-display text-xl uppercase">Fieldnotes<span className="text-primary">/</span></span>
         <nav aria-label="Website demo navigation" className="flex flex-wrap gap-1">
@@ -89,7 +89,7 @@ function MobileDemo() {
   const mobileServices = services.slice(0, 4);
 
   return (
-    <div className="flex min-h-[350px] flex-col items-center justify-center gap-5 sm:flex-row sm:gap-10">
+    <div className="flex min-h-[350px] flex-col items-center justify-center gap-5 text-foreground sm:flex-row sm:gap-10">
       <div className="w-full max-w-[250px] rounded-[26px] border-4 border-secondary bg-background p-3 shadow-lg">
         <div className="mx-auto mb-4 h-1 w-12 rounded-full bg-muted-foreground/40" />
         <div className="min-h-[245px] px-3 pb-3">
@@ -117,7 +117,7 @@ function CampaignDemo() {
   const activeChannel = channels.find((item) => item.name === channel) ?? channels[0];
 
   return (
-    <div className="min-h-[350px] bg-background p-4 sm:p-6">
+    <div className="min-h-[350px] bg-background p-4 text-foreground sm:p-6">
       <div className="flex flex-wrap items-start justify-between gap-4 border-b border-border pb-4"><div><p className="font-mono text-[10px] uppercase text-primary">Campaign planner / sample</p><h3 className="mt-2 font-display text-3xl uppercase">A focused next step.</h3></div><span className="border border-border px-2 py-1 font-mono text-[9px] uppercase text-muted-foreground">Concept only</span></div>
       <div className="mt-5 flex flex-wrap gap-2" role="group" aria-label="Campaign channel">{channels.map((item) => <Button key={item.name} type="button" size="sm" variant={channel === item.name ? "kineticMenu" : "kineticOutline"} onClick={() => { setChannel(item.name); setPreviewOpen(false); }}>{item.name}</Button>)}</div>
       <div className="mt-5 grid gap-5 sm:grid-cols-[1fr_.8fr]">

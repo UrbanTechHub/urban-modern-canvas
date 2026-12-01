@@ -7,7 +7,7 @@ function Wordmark() {
   return (
     <Link to="/" aria-label="UrbanTechHub home" className="inline-flex shrink-0 items-center gap-2.5">
       <span aria-hidden="true" className="size-3 shrink-0 rounded-full bg-primary" />
-      <span className="text-xl font-semibold leading-none">Urban<span className="text-primary">Tech</span>Hub</span>
+      <span className="font-display text-base font-semibold uppercase leading-none sm:text-lg">Urban<span className="text-primary">Tech</span>Hub</span>
     </Link>
   );
 }
@@ -27,7 +27,7 @@ export function SiteHeader() {
         <Wordmark />
         <nav aria-label="Main navigation" className="hidden items-center gap-8 md:flex">
           {links.map((link) => (
-            <Link key={link.to} to={link.to} activeProps={{ className: "text-background" }} className="text-sm font-medium text-background/70 transition-colors hover:text-background">
+            <Link key={link.to} to={link.to} activeProps={{ className: "text-primary" }} className="text-sm font-medium text-background/70 transition-colors hover:text-primary">
               {link.label}
             </Link>
           ))}
