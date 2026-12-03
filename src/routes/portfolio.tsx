@@ -7,10 +7,10 @@ import { SiteLayout } from "@/components/site-layout";
 export const Route = createFileRoute("/portfolio")({
   head: () => ({
     meta: [
-      { title: "Portfolio Concepts — UrbanTechHub" },
-      { name: "description", content: "Explore interactive web, mobile and campaign concepts from UrbanTechHub. Our published portfolio is coming soon." },
-      { property: "og:title", content: "Portfolio Concepts — UrbanTechHub" },
-      { property: "og:description", content: "Try interactive digital experience concepts while our published project portfolio is in progress." },
+      { title: "Portfolio Projects & Concepts — UrbanTechHub" },
+      { name: "description", content: "Explore the live Tobiddex Marine Limited website and interactive web, mobile and campaign concepts from UrbanTechHub." },
+      { property: "og:title", content: "Portfolio Projects & Concepts — UrbanTechHub" },
+      { property: "og:description", content: "Browse the live Tobiddex Marine Limited website alongside interactive digital experience concepts." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
@@ -24,9 +24,9 @@ function PortfolioPage() {
       <main>
         <section className="border-b border-background/10 bg-foreground py-16 text-background md:py-24">
           <div className="mx-auto max-w-7xl px-5 md:px-8 lg:px-12">
-            <p className="font-mono text-[11px] uppercase text-primary">Portfolio / Interactive concepts</p>
-            <h1 className="mt-5 max-w-5xl font-display text-4xl font-semibold leading-tight md:text-6xl">Explore what digital can <span className="text-primary">feel like.</span></h1>
-            <p className="mt-7 max-w-2xl text-base leading-relaxed text-background/75 md:text-lg">Our published portfolio is coming soon. In the meantime, explore these interactive concepts—examples of digital experiences, not completed client projects.</p>
+            <p className="font-mono text-[11px] uppercase text-primary">Portfolio / Live project + concepts</p>
+            <h1 className="mt-5 max-w-5xl font-display text-4xl font-semibold leading-tight md:text-6xl">A real project, <span className="text-primary">open to explore.</span></h1>
+            <p className="mt-7 max-w-2xl text-base leading-relaxed text-background/75 md:text-lg">Browse the live Tobiddex Marine website alongside interactive web, mobile and campaign concepts. The concepts are previews; the live site is the real project.</p>
           </div>
         </section>
         <section className="bg-background px-5 py-12 md:px-8 md:py-20 lg:px-12">

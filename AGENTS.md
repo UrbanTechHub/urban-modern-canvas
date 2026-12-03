@@ -13,3 +13,4 @@
 
 - Organize UrbanTechHub as a multi-page marketing site with shared navigation and footer, dedicated company/contact pages, and a distinct page for each service; this makes every main offering directly discoverable and shareable.
 - Keep marketing colors, typography, and motion in the global design system and use shared Button variants for calls to action; this makes the visual language consistent across pages.
+- Show verified live projects in the existing portfolio showcase through an embedded live site and direct external link; this lets visitors explore real work without recreating client sites.

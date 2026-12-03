@@ -1,24 +1,25 @@
 import { useState } from "react";
-import { ArrowRight, Check, Code2, Megaphone, Smartphone } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import { ArrowRight, Check, Code2, ExternalLink, Megaphone, Ship, Smartphone } from "lucide-react";
+import { Button, ButtonLink } from "@/components/ui/button";
 import { services, type Service } from "@/lib/services";
 
 const showcases = [
-  { id: "web", label: "Web experience", icon: Code2, discipline: "Web development" },
-  { id: "mobile", label: "Mobile flow", icon: Smartphone, discipline: "Mobile apps" },
-  { id: "campaign", label: "Campaign studio", icon: Megaphone, discipline: "Digital marketing" },
+  { id: "tobiddex", label: "Tobiddex Marine", icon: Ship, discipline: "Maritime & logistics", type: "Live project" },
+  { id: "web", label: "Web experience", icon: Code2, discipline: "Web development", type: "Concept" },
+  { id: "mobile", label: "Mobile flow", icon: Smartphone, discipline: "Mobile apps", type: "Concept" },
+  { id: "campaign", label: "Campaign studio", icon: Megaphone, discipline: "Digital marketing", type: "Concept" },
 ] as const;
 
 type ShowcaseId = (typeof showcases)[number]["id"];
 
 export function PortfolioShowcase() {
-  const [activeDemo, setActiveDemo] = useState<ShowcaseId>("web");
+  const [activeDemo, setActiveDemo] = useState<ShowcaseId>("tobiddex");
   const current = showcases.find((demo) => demo.id === activeDemo) ?? showcases[0];
 
   return (
     <section aria-label="Interactive project concepts" className="grid gap-8 lg:grid-cols-[.7fr_1.3fr] lg:gap-14">
       <div className="flex flex-col">
-        <p className="font-mono text-[11px] uppercase text-primary">Choose a concept</p>
+        <p className="font-mono text-[11px] uppercase text-primary">Live project + concepts</p>
         <div role="tablist" aria-label="Interactive concepts" className="mt-5 divide-y divide-border border-y border-border">
           {showcases.map((demo) => {
             const Icon = demo.icon;
@@ -44,21 +45,45 @@ export function PortfolioShowcase() {
             );
           })}
         </div>
-        <p className="mt-6 max-w-sm text-sm leading-relaxed text-muted-foreground">Each concept is a small, hands-on preview of the kind of digital experience our team can create.</p>
+        <p className="mt-6 max-w-sm text-sm leading-relaxed text-muted-foreground">Explore Tobiddex Marine’s live website alongside three hands-on digital experience concepts.</p>
       </div>
 
       <div id="portfolio-preview" role="tabpanel" aria-labelledby={`portfolio-tab-${activeDemo}`} className="min-h-[440px] overflow-hidden rounded-lg border border-background/10 bg-foreground text-background">
         <div className="flex items-center justify-between border-b border-background/10 px-4 py-3">
           <div className="flex items-center gap-2" aria-hidden="true"><span className="size-2 rounded-full bg-destructive/70" /><span className="size-2 rounded-full bg-primary/60" /><span className="size-2 rounded-full bg-muted-foreground/60" /></div>
-          <span className="font-mono text-[10px] uppercase text-background/60">Interactive concept / {current.discipline}</span>
+          <span className="font-mono text-[10px] uppercase text-background/60">{current.type} / {current.discipline}</span>
         </div>
         <div className="p-4 sm:p-7">
           {activeDemo === "web" && <WebsiteDemo />}
           {activeDemo === "mobile" && <MobileDemo />}
           {activeDemo === "campaign" && <CampaignDemo />}
+          {activeDemo === "tobiddex" && <TobiddexDemo />}
         </div>
       </div>
     </section>
+  );
+}
+
+function TobiddexDemo() {
+  return (
+    <div className="-m-4 bg-background text-foreground sm:-m-7">
+      <div className="flex flex-wrap items-center justify-between gap-3 border-b border-border px-4 py-4 sm:px-6">
+        <div>
+          <p className="font-mono text-[10px] uppercase text-primary">Tobiddex Marine Limited</p>
+          <p className="mt-1 text-sm text-muted-foreground">Maritime · logistics · trade · development</p>
+        </div>
+        <ButtonLink href="https://tobiddexmarinelimited.com" target="_blank" rel="noreferrer" size="sm" variant="kineticOutline">
+          Open live project <ExternalLink aria-hidden="true" />
+        </ButtonLink>
+      </div>
+      <iframe
+        title="Interactive live website for Tobiddex Marine Limited"
+        src="https://tobiddexmarinelimited.com"
+        loading="lazy"
+        referrerPolicy="no-referrer"
+        className="h-[520px] w-full border-0 bg-background"
+      />
+    </div>
   );
 }
 

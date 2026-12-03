@@ -1,6 +1,9 @@
 - [x] Build shared UrbanTechHub navigation and footer for all pages.
 - [x] Create dedicated Home, Services, About, Contact, and five service-detail pages.
 - [x] Add new homepage sections using only verified company information.
-- [x] Build a Portfolio page with interactive work samples, clearly labeled where actual project details are unavailable.
+- [x] Build a Portfolio page with a verified live project and clearly labeled concepts where actual project details are unavailable.
 - [x] Add unique page metadata and verify routes/build output.
 - [x] Apply the uploaded agency template across the UrbanTechHub pages without adding unverified claims.
+- [x] Replace the purple-toned accent with blue throughout the shared design tokens.
+- [x] Add Tobiddex Marine Limited as a live, interactive portfolio project with a direct link.
+- [x] Verify the portfolio display at desktop and mobile sizes and run its existing route test.
