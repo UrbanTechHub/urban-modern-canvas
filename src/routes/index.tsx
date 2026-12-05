@@ -4,6 +4,7 @@ import { ButtonLink } from "@/components/ui/button";
 import { SiteLayout } from "@/components/site-layout";
 import { services } from "@/lib/services";
 import astronaut from "@/assets/urban-tech-astronaut.png";
+import infrastructure from "@/assets/urban-tech-infrastructure.jpg";
 
 const processSteps = [
   { number: "01", title: "Consultation & analysis", copy: "We start by understanding your business needs, goals and target audience." },
@@ -67,6 +68,19 @@ function Index() {
           </div>
         </section>
 
+        <section aria-labelledby="foundation-heading" className="relative isolate overflow-hidden bg-foreground text-background">
+          <img src={infrastructure} alt="Server racks connected by bright network cabling" width={1536} height={1024} loading="lazy" className="pointer-events-none absolute inset-0 h-full w-full object-cover object-[72%_center] opacity-70" />
+          <div className="pointer-events-none absolute inset-0 bg-foreground/55" />
+          <div className="relative mx-auto flex min-h-[430px] max-w-7xl flex-col justify-center px-5 py-16 md:min-h-[500px] md:px-8 lg:px-12">
+            <div className="max-w-2xl">
+              <p className="font-mono text-xs uppercase text-primary">A stronger foundation</p>
+              <h2 id="foundation-heading" className="mt-4 font-display text-4xl font-semibold leading-tight md:text-6xl">Technology ready for your next stage.</h2>
+              <p className="mt-5 max-w-xl text-base leading-relaxed text-background/80 md:text-lg">Bring your digital tools, infrastructure and day-to-day workflows together with practical support shaped around your business.</p>
+              <ButtonLink className="mt-8" variant="kinetic" size="kinetic" href="/services/cloud-setup">Explore cloud setup <ArrowRight aria-hidden="true" /></ButtonLink>
+            </div>
+          </div>
+        </section>
+
         <section id="services" className="scroll-mt-20 bg-background px-5 py-12 md:px-8 md:py-20 lg:px-12">
           <div className="mx-auto max-w-7xl rounded-panel bg-foreground px-5 py-12 text-background sm:px-8 md:px-12 md:py-16">
             <div className="mx-auto mb-10 max-w-3xl text-center md:mb-14"><p className="mb-3 font-mono text-xs uppercase text-primary">Our services</p><h2 className="font-display text-3xl font-semibold leading-tight md:text-5xl">Delivering the right solutions.</h2><p className="mx-auto mt-4 max-w-2xl text-background/70">Digital capabilities shaped around your business and the people you serve.</p></div>
@@ -114,6 +128,17 @@ function Index() {
               ))}
             </div>
             <Link to="/portfolio" className="mt-8 inline-flex items-center gap-2 text-sm font-semibold text-foreground transition-colors hover:text-primary">Explore interactive concepts <ArrowUpRight aria-hidden="true" className="size-4" /></Link>
+          </div>
+        </section>
+
+        <section aria-labelledby="portfolio-spotlight-heading" className="bg-primary py-16 text-primary-foreground md:py-24">
+          <div className="mx-auto grid max-w-7xl gap-8 px-5 md:grid-cols-[1fr_auto] md:items-end md:px-8 lg:px-12">
+            <div className="max-w-3xl">
+              <p className="font-mono text-xs uppercase text-primary-foreground/75">Ideas into experiences</p>
+              <h2 id="portfolio-spotlight-heading" className="mt-4 font-display text-4xl font-semibold leading-tight md:text-6xl">Make your next digital move with clarity.</h2>
+              <p className="mt-5 max-w-2xl text-base leading-relaxed text-primary-foreground/80 md:text-lg">See an interactive project and concepts that show how thoughtful digital work can come together.</p>
+            </div>
+            <ButtonLink variant="kineticInverse" size="kinetic" href="/portfolio">Explore our work <ArrowUpRight aria-hidden="true" /></ButtonLink>
           </div>
         </section>
 

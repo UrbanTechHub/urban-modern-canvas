@@ -7,3 +7,6 @@
 - [x] Replace the purple-toned accent with blue throughout the shared design tokens.
 - [x] Add Tobiddex Marine Limited as a live, interactive portfolio project with a direct link.
 - [x] Verify the portfolio display at desktop and mobile sizes and run its existing route test.
+- [ ] Add additional visual feature sections to the homepage.
+- [ ] Expand the detail copy for all five services.
+- [ ] Add and verify the four user-provided web development packages and prices.

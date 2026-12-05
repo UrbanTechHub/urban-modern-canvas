@@ -1,3 +1,85 @@
+export const webDevelopmentPackages = [
+  {
+    name: "Bronze",
+    price: 165000,
+    features: [
+      "Up to 5 pages",
+      "Yearly domain",
+      "10 GB hosting",
+      "Free .com.ng domain",
+      "5 custom email accounts",
+      "Live chat integration",
+      "Content management system (CMS)",
+      "SSL site security",
+      "Logo",
+      "Google SEO / Analytics",
+      "Social media integration",
+    ],
+  },
+  {
+    name: "Silver",
+    price: 310000,
+    features: [
+      "Up to 10 pages",
+      "Yearly domain",
+      "30 GB hosting",
+      "Free .com.ng or .ng domain",
+      "15 custom email accounts",
+      "Live chat integration",
+      "Content management system (CMS)",
+      "SSL site security",
+      "2 logos",
+      "3 graphic-art designs",
+      "3 months support",
+      "Google SEO / Analytics",
+      "Social media integration",
+      "Payment link integration",
+    ],
+  },
+  {
+    name: "Gold",
+    price: 500000,
+    features: [
+      "Unlimited pages",
+      "Yearly domain",
+      "100 GB hosting",
+      "Free .com.ng or .ng domain",
+      "Unlimited custom email accounts",
+      "Live chat integration",
+      "Content management system (CMS)",
+      "SSL site security",
+      "5 logos",
+      "3 graphic-art designs",
+      "6 months support",
+      "Cloud backup and storage",
+      "Google SEO / Analytics",
+      "Social media integration",
+      "Online payment integration",
+    ],
+  },
+  {
+    name: "Platinum",
+    price: 850000,
+    features: [
+      "Unlimited pages",
+      "Yearly domain",
+      "100 GB hosting",
+      "Free .com, .org, or .ng domain",
+      "Unlimited custom email accounts",
+      "Live chat integration",
+      "Content management system (CMS)",
+      "SSL site security",
+      "5 logos",
+      "3 graphic-art designs",
+      "12 months support",
+      "Cloud backup and storage",
+      "Google SEO / Analytics",
+      "Social media integration",
+      "Online payment integration",
+    ],
+  },
+] as const;
+
 export const services = [
   {
     number: "01",
@@ -5,6 +87,10 @@ export const services = [
     name: "Web development",
     short: "Websites and platforms made to perform, adapt and grow.",
     intro: "Digital experiences built around the people who use them and the goals your business needs to reach.",
+    overview: [
+      "Your website is often the first way a customer meets your business. We plan and build business websites, landing pages and custom web applications around what people need to do, with clear navigation and responsive layouts for different devices.",
+      "From choosing the right structure to launch and ongoing improvements, the goal is a useful digital experience your team can manage and extend.",
+    ],
     details: [
       "Business websites and landing pages",
       "Custom web applications and portals",
@@ -18,6 +104,10 @@ export const services = [
     name: "Mobile apps",
     short: "Thoughtful mobile experiences for the people you serve.",
     intro: "Useful mobile products that bring your services closer to customers, wherever they are.",
+    overview: [
+      "Mobile apps bring important services into a person's pocket. We help plan iOS and Android experiences for customers and teams, turning everyday tasks into clear, focused flows.",
+      "Work can include product planning and interface design, application development, release preparation and continued iteration as needs change.",
+    ],
     details: [
       "iOS and Android product experiences",
       "Customer and team applications",
@@ -31,6 +121,10 @@ export const services = [
     name: "Cloud setup",
     short: "Infrastructure that helps your business stay ready for what’s next.",
     intro: "A dependable cloud foundation designed to support your operations today and your growth tomorrow.",
+    overview: [
+      "Cloud setup is the groundwork behind digital operations. We help plan and configure cloud environments, deployment workflows and performance foundations around the way your business works.",
+      "With practical guidance, your team can understand the setup and make informed improvements as tools and needs evolve.",
+    ],
     details: [
       "Cloud environment planning and setup",
       "Deployment and workflow improvements",
@@ -44,6 +138,10 @@ export const services = [
     name: "Digital marketing",
     short: "Sharper digital strategies to reach the right audience.",
     intro: "Focused digital campaigns and content that help the right people find and understand your business.",
+    overview: [
+      "Digital marketing helps your business become easier to discover and understand. We help shape campaign plans across search and social channels, aligning message, content and audience around your goals.",
+      "Measurement gives the work a direction: observe how people respond, learn what is useful and refine campaigns over time.",
+    ],
     details: [
       "Digital strategy and campaign planning",
       "Search and social channel support",
@@ -57,6 +155,10 @@ export const services = [
     name: "Cybersecurity",
     short: "Security-minded solutions to protect your digital presence.",
     intro: "Practical security support to help reduce risk across your digital tools, systems and customer experiences.",
+    overview: [
+      "Security is part of every customer and team experience. We help review a business's digital posture, identify practical areas to reduce risk, and bring safer access and operational practices into the tools people use.",
+      "From website and app planning to digital resilience guidance, the focus is on clear, workable steps that fit your business.",
+    ],
     details: [
       "Security posture reviews",
       "Risk-aware website and app planning",
